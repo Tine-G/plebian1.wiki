@@ -27,6 +27,8 @@ As of writing this (7th December 2020), the following code and explanation works
 * AT24C64 - Atmel
 * M24C64 - ST Microelectronics
 
+This document is mainly written for personal reference, if there are inaccuracies in this document please let me know.
+
 ###### [Back to top](https://github.com/Tine-G/plebian1/wiki/Arduino-with-external-i2c-EEPROM/#contents)
 ---
 ## Support
