@@ -1,7 +1,7 @@
 ## Contents
 1. [Disclaimer](https://github.com/Tine-G/plebian1/wiki/Arduino-with-external-i2c-EEPROM/_edit#disclaimer)
 1. [Support](https://github.com/Tine-G/plebian1/wiki/Arduino-with-external-i2c-EEPROM/_edit#support)
-1. [I2C Protocol & Components](https://github.com/Tine-G/plebian1/wiki/Arduino-with-external-i2c-EEPROM/_edit#i2c-protocol--components)
+1. [I2C Protocol & Components](https://github.com/Tine-G/plebian1/wiki/Arduino-with-external-i2c-EEPROM/#i2c-protocol--components)
    1. Start/Stop Condition
    1. Device Address
    1. Register Address
